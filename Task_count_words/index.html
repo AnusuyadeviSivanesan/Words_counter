@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count Words</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="outer">
+        <div id="inner">
+            <textarea name="" id="textarea" rows="10" cols="15"></textarea>
+        </div>
+        <button id="button" onclick="calculate()">Calculate words</button>
+      
+        <div id="result">
+            
+        </div>
+    </div>
+
+    <script>
+        function calculate(){
+            let Str=(document.getElementById("textarea").value)
+            let Str1=(Str.split(" ")).length;
+            let result=document.getElementById("result");
+            result.innerHTML=Str1;
+        }
+    </script>
+</body>
+</html>
